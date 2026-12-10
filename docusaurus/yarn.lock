@@ -1902,7 +1902,7 @@
     tslib "^2.6.0"
     utility-types "^3.10.0"
 
-"@docusaurus/theme-mermaid@^3.10.2":
+"@docusaurus/theme-mermaid@^3.0.0", "@docusaurus/theme-mermaid@^3.10.2":
   version "3.10.2"
   resolved "https://registry.npmjs.org/@docusaurus/theme-mermaid/-/theme-mermaid-3.10.2.tgz"
   integrity sha512-Stssh5MYQJ+EdYugUXf+ZcpeJFQPKXf0KCd/SWp10o3CmXNaOoh5IEgVjVqY1e1XhQf3on4+Y4BnrMiD95E2SQ==
@@ -2344,6 +2344,11 @@
   dependencies:
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
+
+"@pagefind/linux-x64@1.6.0":
+  version "1.6.0"
+  resolved "https://registry.npmjs.org/@pagefind/linux-x64/-/linux-x64-1.6.0.tgz"
+  integrity sha512-IbMSx/+Vr/Xk0TTBlLkjgK+rvnbOXGmmb2/MKxQu99AR5DsqQoV3NKEA9PQz2tAhuCZjeD5xJBp4w5N5DHIC7Q==
 
 "@peculiar/asn1-cms@^2.6.0", "@peculiar/asn1-cms@^2.9.4":
   version "2.9.4"
@@ -3186,12 +3191,13 @@
   resolved "https://registry.npmjs.org/@vantagecompute/docusaurus-plugin-pydoc/-/docusaurus-plugin-pydoc-0.1.1.tgz"
   integrity sha512-nr+2JEAAfvSKPSQpk3uAtFQJPUYmflJCJEMul1wwKYsAjx29+LlD1wTM5AcyHa2MiptQMGskaOv0nzT+rGuYvQ==
 
-"@vantagecompute/docusaurus-theme@^0.5.0":
-  version "0.5.0"
-  resolved "https://registry.npmjs.org/@vantagecompute/docusaurus-theme/-/docusaurus-theme-0.5.0.tgz"
-  integrity sha512-Vmyimr91gMpEZta/AMZcG1KCL2g+g2uatfOoFLqkAalSLe1TQNkyyFPhX9jhkykU3cQDbJ8GsZSoDPVZ+lx/KA==
+"@vantagecompute/docusaurus-theme@^0.5.10":
+  version "0.5.10"
+  resolved "https://registry.npmjs.org/@vantagecompute/docusaurus-theme/-/docusaurus-theme-0.5.10.tgz"
+  integrity sha512-pMVeg3jW9iw8vuWUqgQ/B3Ga6JIUOjohdjX90ccSQAL0Zg+C+w1t3+AGdBeJJIGp/xAqBlwpd2MCe7j2mEGqKg==
   dependencies:
     clsx "^2.1.1"
+    pagefind "^1.6.0"
     unist-util-visit "^5.1.0"
 
 "@webassemblyjs/ast@^1.14.1", "@webassemblyjs/ast@1.14.1":
@@ -7528,6 +7534,19 @@ package-manager-detector@^1.7.0:
   version "1.8.0"
   resolved "https://registry.npmjs.org/package-manager-detector/-/package-manager-detector-1.8.0.tgz"
   integrity sha512-yQA4H19AmPEoMUeavPMDIe1higySl/gH/yaQrkT/s07Qp+7pp2hYz30N3z2l5BkjVkF9Ow6o0wjJamm2y7Sn0A==
+
+pagefind@^1.6.0:
+  version "1.6.0"
+  resolved "https://registry.npmjs.org/pagefind/-/pagefind-1.6.0.tgz"
+  integrity sha512-yeOd9EA0TUE1PUfbQIluBxzPadBG5/0BV48FAxwMVLkhZcOvwCz6TX4/a/Ofz97pF9/FwwT7CVbTC97BfmI+LQ==
+  optionalDependencies:
+    "@pagefind/darwin-arm64" "1.6.0"
+    "@pagefind/darwin-x64" "1.6.0"
+    "@pagefind/freebsd-x64" "1.6.0"
+    "@pagefind/linux-arm64" "1.6.0"
+    "@pagefind/linux-x64" "1.6.0"
+    "@pagefind/windows-arm64" "1.6.0"
+    "@pagefind/windows-x64" "1.6.0"
 
 param-case@^3.0.4:
   version "3.0.4"
