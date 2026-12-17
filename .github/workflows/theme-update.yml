@@ -1,0 +1,32 @@
+# Puts theme patch releases on the live docs: a Dependabot PR that bumps
+# @vantagecompute/docusaurus-theme alone, by a patch version, is built and
+# merged. Then this workflow starts again on main, where the latest release is
+# refreshed with the new theme (tag docs-refresh/<release>+theme-<version>) and
+# deployed by deploy-docs.yml. Run it by hand to refresh now.
+name: Theme update
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      theme-version:
+        description: "Theme version (empty = latest on npm)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    uses: vantagecompute/vantage-docusaurus-theme/.github/workflows/spoke-theme-update.yml@46188b45b72be709f82408a2af61dbf41ce2bafa # main, theme PR #42
+    with:
+      release-tag-pattern: "v[0-9]*"
+      theme-version: ${{ inputs.theme-version || '' }}
+    # No App key: no tag ruleset limits tag creation here, so GITHUB_TOKEN can
+    # push the docs-refresh/* tag.
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+      checks: read
